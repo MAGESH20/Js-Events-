@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>I am learn full stack devlopment little bit only.
+        And its very confousion.</h1>
+
+        <h2 id="main-title">Hello,World</h2>
+        <button id="change-title">Change Title</button>
+        <h3 id="h3">Tension,angry,depressions</h3>
+
+        <script>
+            const title = document.getElementById("main-title");
+            const button = document.getElementById("change-title");
+            const header =document.getElementsByTagName("h1")
+            const h3= document.getElementById("h3")
+                button.addEventListener("click",function (){
+                title.textContent ="Welcome to the DOM";
+                title.style.color="blue";
+                header[0].style.color ="red";
+                 h3.style.color="green";
+                
+                document.body.style.backgroundColor ="goldenrod";
+
+                
+          
+               
+                
+            });
+
+        </script>
+    
+</body>
+</html>

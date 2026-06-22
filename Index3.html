@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>
+    MY self Magesh and my hobby is playing football.
+    My favourite player is Mbappe.
+</h1>
+
+<p>
+    Mbappe is a France country player. And he plays some league matches.
+    Now he plays for Real Madrid club.
+</p>
+
+<input type="text" id="item-input" placeholder="Enter the player (eg. Dembele)">
+<button id="add-item">Add Player</button>
+
+<ul id="shopping-list"></ul>
+
+<p id="people-says">People says: Mbappe face looks like turtle</p>
+
+<script>
+    const inputfield = document.getElementById("item-input");
+    const addbutton = document.getElementById("add-item");
+    const shoppinglist = document.getElementById("shopping-list");
+    const peoplesays = document.getElementById("people-says");
+
+    let ShoppingItems = [];
+
+    addbutton.addEventListener("click", function () {
+
+        const newItem = inputfield.value.trim();
+
+        if (newItem) {
+            ShoppingItems.push(newItem);
+
+            const listItem = document.createElement("li");
+            listItem.textContent = newItem;
+
+
+          const removeButton=document.createElement("button");
+          removeButton.textContent="Remove";
+          removeButton.style.marginLeft="10px";
+          removeButton.addEventListener("click",function (){
+            listItem.remove();
+
+          })
+            listItem.appendChild(removeButton);
+            shoppinglist.appendChild(listItem);
+
+            inputfield.value = "";
+        }
+    });
+</script>
+</body>
+</html>

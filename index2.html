@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2 id="main-title">Shopping list</h2>
+    <p class="item">Item 1</p>
+    <p class="item">Item 2</p>
+    <p>Another Item</p>
+    <script>
+        const title=document.getElementById("main-title");
+        title.style.color="blue"
+
+        const items =document.getElementsByClassName("item");
+        for ( i= 0; i< items.length; i++) {
+            items[i].style.fontweight="blod";
+            
+            const paragraphs =document.getElementsByTagName("p");
+        
+            paragraphs[0].style.color="red";
+           paragraphs[2].style.color="green"
+
+            
+        }
+    </script>
+
+</body>
+</html>
